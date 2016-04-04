@@ -15,7 +15,7 @@ EVERYTHING. The goal of this wiki is to provide a central resource where members
  * [[Videos]]
  * [[Other Resources]]
 * Campus connections
- * [[Events + Competitions]]
+ * [[Events & Competitions]]
  * [[Seminars]]
  * [[People/Groups]]
 * DS in Social Media
