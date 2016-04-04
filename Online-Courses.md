@@ -13,9 +13,7 @@
  * Credit: Coursera
 
 ## Machine Learning Courses 
-
 * [Stanford: Machine Learning with Andrew Ng](https://www.coursera.org/learn/machine-learning)
-* u
  * The defacto machine learning course that data scientists will almost unanimously recommended.
  * Prereq: Linear algebra and basic programming, maybe some statistics and probability; most of the mathematics is reviewed within the course
  * Credit: Coursera
