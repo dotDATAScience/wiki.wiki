@@ -1,3 +1,4 @@
+* [[Home]]
 * Resources
  * [[Basic Tutorials]]
  * [[Past Talks and Workshops]]
