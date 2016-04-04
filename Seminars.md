@@ -1,5 +1,5 @@
 ## Statistics
-* [https://www.stat.wisc.edu/calendar-node-field-event-date/week Statistics Dept Events]
+* [Statistics Dept Events](https://www.stat.wisc.edu/calendar-node-field-event-date/week)
  * Weekly talks offered by the statistics department, including visiting faculty and professors across campus.
 
 ## Optimization
