@@ -20,3 +20,11 @@ EVERYTHING. The goal of this wiki is to provide a central resource where members
  * [[People/Groups]]
 * DS in Social Media
  * [[Blogosphere]]
+ * [[Podcasts]]
+ * [[Twitterverse]]
+
+Also check out the local UW groups and Madison meetups which host data science related events hosted by industry professionals (many times with free food)
+
+* [CS Dept's Undergraduate Projects Lab](http://uw-upl.github.io/)
+* [Madison Big Data](http://www.meetup.com/BigDataMadison/)
+* [Data Science Madison](http://www.meetup.com/Data-Science-Madison/)
