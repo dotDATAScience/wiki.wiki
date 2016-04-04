@@ -4,7 +4,7 @@
 
 ## Hackathons 
 Hackathons are a great way to gain hands on experience in tech, whether to learn, compete, or get free swag.
-*[MLH Collegiate Hackathons](http://mlh.io/)
+* [MLH Collegiate Hackathons](http://mlh.io/)
  * MHacks
  * HackIllinois
  * WildHacks
