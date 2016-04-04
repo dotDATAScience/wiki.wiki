@@ -1,6 +1,6 @@
 ## Introductory Courses
 
-*[http://cs109.github.io/2015/ '''Harvard CS109: Data Science''']
+*[Harvard CS109: Data Science](http://cs109.github.io/2015/)
  * Harvard's new course on data science has become a godsend for the self-learning data science. One of the most extensive surveys of data science from data engineering to statistical methods and intelligence to machine learning and beyond. The entirely trove of lecture videos, homeworks, and labs are available for free.
  * Prereqs: Basic programming experience reccomended
  * Credit: None, but you can potentially join the Harvard Extension program
