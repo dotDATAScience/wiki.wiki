@@ -1,7 +1,7 @@
 # Welcome to DotDATA's Wiki
 
 ## Who Are We?
-dotDATA is an inspirational place to begin surfing society’s next big wave — the Data Science wave.  As a University of Wisconsin, Madison (UW Madison) student organization, we draw UW students with expertise and interests in data science together to walk through tutorials, discuss technologies, and help each other overcome learning barriers.
+dotDATA is an inspirational place to begin surfing society’s next big wave — the Data Science wave.  As a University of Wisconsin, Madison (UW Madison) student organization, we draw UW students with expertise and interests in data science across disciplines together to walk through tutorials, discuss technologies, and help each other overcome learning barriers.
 
 You can find more information about DotDATA at our website at <www.dotdatascience.org/>
 
